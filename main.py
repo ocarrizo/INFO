@@ -12,7 +12,7 @@ app = FastAPI()
 
 @app.get("/files")
 def get_files():
-    return {"files": ["osky champion", "Selva te amo !!!!!"]}
+    return {"files": ["SELVA TE AMOOOOOOOOOOOO!!!!!"]}
 
 @app.post("/files")
 def create_file(name: str):
