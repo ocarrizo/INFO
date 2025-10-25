@@ -20,4 +20,4 @@ def create_file(name: str):
 
 @app.get("/files/{file_name}")
 def read_file(file_name: str):
-    return {"file": file_name, "content": "contenido del archivo..."}
+    return {"file": file_name, "content": "contenido del archivo......"}
